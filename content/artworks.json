@@ -1,56 +1,47 @@
 [
   {
-    "title": "Afterimage",
-    "image": "",
+    "title": "Campus Corner",
+    "image": "/uploads/tempImagejTDrX8.jpg",
     "category": "Painting",
-    "medium": "Acrylic on canvas",
+    "medium": "Gouache on paper",
     "year": "2026",
-    "description": "A study in recollection, softened edges, and the emotional residue of a familiar scene.",
+    "description": "Gouache study at a quiet stoplight, containing the emotional residue of a familiar college campus scene.",
     "featured": true
   },
   {
-    "title": "The Familiar Shape",
-    "image": "",
+    "title": "Reflections",
+    "image": "/uploads/IMG_7739.JPG",
+    "category": "Painting",
+    "medium": "Acrylic on Paper",
+    "year": "2026",
+    "description": "Landscape study captures the movement of water ripples and reflections. The experience was an attempt to reconnect with a part of myself that had drifted away. ",
+    "featured": false
+  },
+  {
+    "title": "Unknowable",
+    "image": "/uploads/IMG_4906.JPG",
     "category": "Drawing",
     "medium": "Graphite on paper",
-    "year": "2026",
-    "description": "A drawing concerned with the details that remain recognizable when a memory begins to blur.",
-    "featured": false
-  },
-  {
-    "title": "A Place Remembered",
-    "image": "",
-    "category": "Painting",
-    "medium": "Gouache on paper",
     "year": "2025",
-    "description": "An atmospheric painting about place, distance, and the shifting character of remembered spaces.",
+    "description": "An exploration of emotional distance within a relationship meant to be important. Despite the physical closeness and outward care, the child's face remains obscured. The obscurity represents a childhood spent disconnected. A reflection on the difference between being physically present and truly knowing someone.  ",
     "featured": false
   },
   {
-    "title": "Passing Light",
-    "image": "",
-    "category": "Studies",
-    "medium": "Acrylic study",
-    "year": "2025",
-    "description": "A small color and light study.",
-    "featured": false
-  },
-  {
-    "title": "Untitled (Figure)",
-    "image": "",
+    "title": "Someone should tell them",
+    "image": "/uploads/tempImageaWL5DG.jpg",
     "category": "Drawing",
-    "medium": "Colored pencil on paper",
-    "year": "2025",
-    "description": "A work on paper exploring presence, absence, and the expressive potential of a partial image.",
+    "medium": "Colored Pencil on paper",
+    "year": "2026",
+    "description": "Drawing depicts a moment in a young relationship. The colors portray how inevitably, the relationship causes darkness, stress, and turmoil, as represented by the line work within the heads and the dark navy color choice. As the colors leech from the youthful pair, what is disappearing is each individuals vitality and happiness. Their hope for a bright future together. ",
     "featured": false
   },
   {
-    "title": "Blue Hour",
-    "image": "",
-    "category": "Painting",
-    "medium": "Acrylic on panel",
-    "year": "2024",
-    "description": "A quiet study of dusk, silhouette, and the atmosphere of the in-between.",
+    "title": "Unfocused",
+    "image": "/uploads/tempImagevGsQuS.jpg",
+    "category": "Drawing",
+    "medium": "Colored Pencil on paper",
+    "year": "2025",
+    "description": "Blurry portrait depicts how despite one's efforts to known oneself, they seem to be ever-evasive and the answers remain unfocused. ",
     "featured": false
   }
 ]
