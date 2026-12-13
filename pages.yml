@@ -1,0 +1,62 @@
+media:
+  input: public/uploads
+  output: /uploads
+  rename: safe
+  categories: [image]
+  extensions: [jpg, jpeg, png, webp, avif]
+
+content:
+  - name: artworks
+    label: Artwork portfolio
+    type: file
+    path: content/artworks.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: image
+        label: Artwork photograph
+        type: image
+      - name: category
+        type: string
+      - name: medium
+        type: string
+      - name: year
+        type: string
+      - name: description
+        type: text
+      - name: featured
+        type: boolean
+
+  - name: site
+    label: Website details
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: artist_name
+        label: Artist name
+        type: string
+      - name: brand
+        label: Website name
+        type: string
+      - name: intro
+        label: Homepage introduction
+        type: text
+      - name: artist_statement
+        label: Artist statement
+        type: text
+      - name: about_lead
+        label: About introduction
+        type: text
+      - name: contact_email
+        label: Contact email
+        type: string
+      - name: hero_image
+        label: Homepage featured image
+        type: image
+      - name: about_image
+        label: About page image
+        type: image
