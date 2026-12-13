@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Afterimage",
+    "image": "",
+    "category": "Painting",
+    "medium": "Acrylic on canvas",
+    "year": "2026",
+    "description": "A study in recollection, softened edges, and the emotional residue of a familiar scene.",
+    "featured": true
+  },
+  {
+    "title": "The Familiar Shape",
+    "image": "",
+    "category": "Drawing",
+    "medium": "Graphite on paper",
+    "year": "2026",
+    "description": "A drawing concerned with the details that remain recognizable when a memory begins to blur.",
+    "featured": false
+  },
+  {
+    "title": "A Place Remembered",
+    "image": "",
+    "category": "Painting",
+    "medium": "Gouache on paper",
+    "year": "2025",
+    "description": "An atmospheric painting about place, distance, and the shifting character of remembered spaces.",
+    "featured": false
+  },
+  {
+    "title": "Passing Light",
+    "image": "",
+    "category": "Studies",
+    "medium": "Acrylic study",
+    "year": "2025",
+    "description": "A small color and light study.",
+    "featured": false
+  },
+  {
+    "title": "Untitled (Figure)",
+    "image": "",
+    "category": "Drawing",
+    "medium": "Colored pencil on paper",
+    "year": "2025",
+    "description": "A work on paper exploring presence, absence, and the expressive potential of a partial image.",
+    "featured": false
+  },
+  {
+    "title": "Blue Hour",
+    "image": "",
+    "category": "Painting",
+    "medium": "Acrylic on panel",
+    "year": "2024",
+    "description": "A quiet study of dusk, silhouette, and the atmosphere of the in-between.",
+    "featured": false
+  }
+]
