@@ -1,4 +1,13 @@
+
+
+media:
+  input: public/uploads
+  output: /uploads
+
 content:
+
+
+
   - name: artworks
     label: Artwork portfolio
     type: file
